@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Portfolio of Carla Alvarez, a multidisciplinary creative working across brand identity, digital design, marketing and creative direction.">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Carla Alvarez Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: a mosaic of ruled tiles, taken from Carla's About Me collage. Cream and burgundy tiles on a warm beige ground, photographic tiles of lily, silk, arches and palm, italic serif display with wide-tracked sans labels. Tiles stay cream in dark mode; only the ground turns to deep wine. */
+:root {
+  --bg: #e6dacf;
+  --fg: #3a0d14;
+  --muted: #6c5558;
+  --line: #d2c1b4;
+  --accent: #6a1626;
+  --tile: #eaddd3;
+  --tile-fg: #3a0d14;
+  --tile-muted: #6c5558;
+  --tile-accent: #6a1626;
+  --deep: #4a0f1c;
+  --deep-fg: #f0e5da;
+  --deep-gold: #d9b27d;
+  --btn-bg: #5a1220;
+  --btn-fg: #f0e5da;
+  --display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #150608; --fg: #f0e5da; --muted: #b6a29f; --line: #3a1c22; --accent: #d9b27d;
+    --deep: #2b0c14; --btn-bg: #d9b27d; --btn-fg: #2b0c14; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #150608; --fg: #f0e5da; --muted: #b6a29f; --line: #3a1c22; --accent: #d9b27d;
+  --deep: #2b0c14; --btn-bg: #d9b27d; --btn-fg: #2b0c14; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font: 500 1.2rem/1.6 var(--display);
+  padding-block: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 62rem; margin: 0 auto; }
+a { color: inherit; }
+:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.caps { font: 400 0.72rem/1.5 var(--sans); letter-spacing: 0.3em; text-transform: uppercase; color: var(--muted); }
+.eyebrow { color: var(--accent); }
+.tile { background: var(--tile); color: var(--tile-fg); }
+.tile .caps { color: var(--tile-muted); }
+.deep { background: var(--deep); color: var(--deep-fg); }
+.deep .caps { color: var(--deep-gold); }
+
+header.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem 2rem; flex-wrap: wrap; padding-block: 1.6rem; }
+.mark { font: italic 500 1.5rem var(--display); letter-spacing: 0.02em; }
+nav { display: flex; gap: 1.75rem; flex-wrap: wrap; }
+nav a { text-decoration: none; color: var(--muted); }
+nav a:hover { color: var(--accent); }
+
+/* Hero mosaic */
+.mosaic { display: grid; grid-template-columns: 1.7fr 1fr 1fr; grid-template-rows: repeat(2, minmax(15.5rem, 1fr)); gap: 6px; }
+.t-title { grid-row: 1 / 3; position: relative; overflow: hidden; padding: clamp(1.5rem, 3.5vw, 2.5rem); display: flex; flex-direction: column; min-height: 32rem; }
+.t-title h1 { font: italic 400 clamp(3.2rem, 9vw, 5.8rem)/0.92 var(--display); margin: 1.1rem 0 1.25rem; color: var(--tile-accent); letter-spacing: -0.01em; }
+.t-title .tag { font: italic 500 clamp(1.15rem, 2.2vw, 1.5rem)/1.35 var(--display); margin: 0; max-width: 11rem; position: relative; z-index: 1; }
+.t-title .lily { position: absolute; right: 0; bottom: 0; width: 44%; height: auto; display: block; }
+.ph { position: relative; overflow: hidden; min-height: 11rem; background: var(--tile); }
+.ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.04); }
+.m-palm { grid-column: 3; grid-row: 1 / 3; }
+.cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem; }
+.btn { display: inline-block; padding: 0.95rem 2.1rem; font: 400 0.72rem var(--sans); letter-spacing: 0.3em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); }
+.btn.solid { background: var(--btn-bg); border-color: var(--btn-bg); color: var(--btn-fg); }
+.btn:hover { opacity: 0.85; }
+
+section { padding-block: clamp(3.5rem, 9vw, 6rem) 0; }
+.head { text-align: center; margin-bottom: clamp(1.75rem, 4vw, 3rem); }
+h2 { font: italic 400 clamp(2.2rem, 5.5vw, 3.6rem)/1.05 var(--display); margin: 0.6rem 0 0; text-wrap: balance; }
+h2 em { color: var(--accent); }
+.deep h2 em { color: var(--deep-gold); }
+
+/* Practice mosaic: six disciplines between photographic tiles */
+.practice { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; list-style: none; margin: 0; padding: 0; }
+.practice .cell { padding: 2rem 1.75rem 2.2rem; }
+.practice h3 { font: italic 500 1.9rem/1.1 var(--display); color: var(--tile-accent); margin: 0 0 0.6rem; }
+.practice p { margin: 0; font-size: 1.12rem; line-height: 1.5; color: var(--tile-muted); }
+
+/* Approach: one deep burgundy tile, a true sequence so numbered */
+.approach { padding: clamp(2rem, 6vw, 4rem); }
+.approach .head { margin-bottom: 2.5rem; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; list-style: none; margin: 0; padding: 0; }
+.steps li { border-top: 1px solid var(--deep-gold); padding-top: 1.1rem; }
+.steps .n { font: italic 400 1.2rem var(--display); color: var(--deep-gold); }
+.steps h3 { font: italic 500 1.9rem/1.1 var(--display); margin: 0.2rem 0 0.5rem; }
+.steps p { margin: 0; font-size: 1.1rem; line-height: 1.5; color: rgba(240, 229, 218, 0.78); }
+
+
+.about-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.a-cell { padding: clamp(1.5rem, 4vw, 2.5rem); }
+.a-intro { grid-column: span 4; }
+.a-portrait { grid-column: span 2; grid-row: 1 / 3; min-height: 0; align-self: start; }
+.a-portrait img { position: static; width: 100%; height: auto; object-fit: contain; transform: none; }
+.ph.a-portrait:hover img { transform: none; }
+.a-approach { grid-column: span 4; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; }
+.a-half { grid-column: span 3; }
+.a-goal { grid-column: span 6; }
+.a-intro h3 { font: italic 400 clamp(2.6rem, 6.5vw, 4rem)/1 var(--display); color: var(--tile-accent); margin: 0.6rem 0 1.1rem; }
+.a-intro p { margin: 0; max-width: 30rem; font-size: 1.2rem; line-height: 1.55; }
+.a-half h3 { font: italic 500 1.9rem/1.1 var(--display); color: var(--tile-accent); margin: 0 0 1rem; }
+.a-half ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.a-half li { border-top: 1px solid rgba(106, 22, 38, 0.22); padding-top: 0.6rem; font-size: 1.15rem; }
+.big { font: italic 400 clamp(1.5rem, 3.2vw, 2.1rem)/1.25 var(--display); margin: 0; text-wrap: balance; }
+.a-goal .big { max-width: 40rem; margin-top: 0.9rem; }
+
+/* Case studies: each a visual story. An image or wordmark tile, then Brief, Idea, Result */
+.projects { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(4rem, 10vw, 7rem); }
+.project { display: grid; gap: 2rem; }
+.panel { position: relative; overflow: hidden; aspect-ratio: 16 / 8; min-height: 13rem; display: grid; place-items: center; }
+.panel.word-panel { background: radial-gradient(ellipse at 30% 20%, #6a1626 0%, var(--deep) 72%), var(--deep); }
+.panel.word-panel::before { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(240, 229, 218, 0.3); pointer-events: none; }
+.panel .word { margin: 0; font: italic 400 clamp(3.5rem, 15vw, 9rem)/1 var(--display); letter-spacing: 0.02em; padding-bottom: 0.08em; color: var(--deep-fg); text-align: center; max-width: 100%; overflow-wrap: anywhere; }
+.panel .tagline { position: absolute; left: 1.5rem; bottom: 1.25rem; right: 1.5rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.panel .tagline .caps { color: var(--deep-fg); }
+.panel.img { aspect-ratio: auto; min-height: 0; padding: clamp(1.25rem, 3vw, 2rem); }
+.panel.img img { display: block; max-width: 100%; max-height: 44rem; width: auto; height: auto; }
+.project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 2rem; flex-wrap: wrap; }
+.project-head h3 { font: italic 400 clamp(2.1rem, 4.5vw, 3rem)/1.05 var(--display); margin: 0; }
+.story { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 2.5rem; }
+.story > div { border-top: 1px solid var(--accent); padding-top: 1rem; }
+.story h4 { font: 400 0.72rem/1.4 var(--sans); letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.6rem; }
+.story p { margin: 0; font-size: 1.12rem; line-height: 1.55; color: var(--muted); }
+.gallery { display: grid; gap: 1.5rem; }
+.g-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.g-row.r3 { grid-template-columns: minmax(0, 1fr); }
+.g-row.r3 figure { max-width: 40rem; margin-inline: auto; width: 100%; }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; height: auto; }
+.gallery figcaption { margin-top: 0.7rem; }
+.video-note { margin: 0; }
+.videos-head { margin-bottom: -1rem; }
+.videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.vid { display: grid; gap: 0.6rem; text-decoration: none; color: inherit; }
+.vid-thumb { position: relative; display: block; overflow: hidden; background: var(--tile); }
+.vid-thumb img { display: block; width: 100%; height: auto; }
+.play { position: absolute; left: 50%; top: 50%; width: 3.5rem; height: 3.5rem; margin: -1.75rem 0 0 -1.75rem; border-radius: 50%; background: rgba(58, 13, 20, 0.78); border: 1px solid rgba(240, 229, 218, 0.7); }
+.play::after { content: ""; position: absolute; left: 50%; top: 50%; margin: -0.6rem 0 0 -0.3rem; border-left: 0.95rem solid #f0e5da; border-top: 0.6rem solid transparent; border-bottom: 0.6rem solid transparent; }
+.vid-title { font: italic 500 1.5rem/1.15 var(--display); }
+.vid:hover .vid-title { color: var(--accent); }
+.video-note a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 0.15em; }
+.video-note a:hover { color: var(--fg); }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px; }
+.visit { margin: 0; display: flex; flex-wrap: wrap; gap: 1rem 2.25rem; }
+.visit a { text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 0.25em; color: var(--accent); }
+.visit a:hover { color: var(--fg); }
+
+.sites { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; list-style: none; margin: 0; padding: 0; }
+.site { padding: clamp(1.75rem, 4vw, 2.75rem); display: flex; flex-direction: column; align-items: flex-start; gap: 0.9rem; min-height: 17rem; }
+.site h3 { font: italic 400 clamp(2rem, 4.5vw, 2.8rem)/1.05 var(--display); margin: 0; }
+.site.tile h3 { color: var(--tile-accent); }
+.site p { margin: 0; font-size: 1.15rem; line-height: 1.5; max-width: 24rem; }
+.site.tile p { color: var(--tile-muted); }
+.site.deep p { color: rgba(240, 229, 218, 0.8); }
+.site .go { margin-top: auto; text-decoration: none; padding-bottom: 0.25em; border-bottom: 1px solid currentColor; }
+.site.tile .go { color: var(--tile-accent); }
+.site.deep .go { color: var(--deep-gold); }
+.sites-note { text-align: center; margin: 1.25rem 0 0; }
+.edu { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.edu li { padding: clamp(1.5rem, 4vw, 2.5rem); }
+.edu h3 { font: italic 500 clamp(1.8rem, 3.6vw, 2.3rem)/1.1 var(--display); color: var(--tile-accent); margin: 0.7rem 0 0.2rem; }
+.edu .school { margin: 0 0 0.9rem; font: 400 0.72rem/1.5 var(--sans); letter-spacing: 0.3em; text-transform: uppercase; color: var(--tile-muted); }
+.edu p:last-child { margin: 0; font-size: 1.12rem; line-height: 1.5; color: var(--tile-muted); }
+.info-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.info-grid .a-half { grid-column: auto; }
+.certs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.certs .a-half { grid-column: auto; }
+.certs .a-half:last-child { grid-column: 1 / -1; }
+.certs .a-half:last-child ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem 2rem; }
+.certs-note { text-align: center; margin: 1.25rem 0 0; }
+.exp { list-style: none; margin: 0 auto; padding: 0; max-width: 42rem; display: grid; gap: 6px; }
+.exp li { display: flex; justify-content: space-between; gap: 0.5rem 2rem; flex-wrap: wrap; padding: 1.6rem 1.75rem; }
+.exp .role { font: italic 500 1.8rem/1.1 var(--display); color: var(--tile-accent); }
+.exp .where { display: inline-block; margin-top: 0.4rem; font: 400 0.72rem/1.5 var(--sans); letter-spacing: 0.3em; text-transform: uppercase; color: var(--tile-muted); }
+.exp .when { align-self: center; }
+.exp .desc { flex-basis: 100%; margin: 0.4rem 0 0; font-size: 1.12rem; line-height: 1.55; color: var(--tile-muted); max-width: 34rem; }
+
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) 22rem; gap: 6px; }
+.contact-card { padding: clamp(2rem, 6vw, 4rem); }
+.contact-card h2 em { color: var(--deep-gold); }
+.closing { font: italic 500 clamp(1.3rem, 3vw, 1.65rem)/1.4 var(--display); max-width: 30rem; margin: 1.25rem 0 0; text-wrap: balance; }
+.mail { margin: 1.75rem 0 0.5rem; font: italic 400 clamp(1.4rem, 4.2vw, 2.4rem)/1.15 var(--display); overflow-wrap: anywhere; }
+.mail button { font: inherit; background: none; border: 0; border-bottom: 1px solid var(--deep-gold); color: var(--deep-fg); padding: 0 0 0.15em; cursor: pointer; max-width: 100%; text-align: left; }
+.mail button:hover { color: var(--deep-gold); }
+.hint { min-height: 1.6em; font: 300 0.9rem var(--sans); color: rgba(240, 229, 218, 0.7); margin: 0.5rem 0 1.25rem; }
+.phone { font: 500 1.6rem/1.2 var(--display); letter-spacing: 0.06em; margin: 0 0 1.5rem; }
+.links { display: flex; gap: 2rem; flex-wrap: wrap; }
+.links a { text-decoration: none; color: var(--deep-gold); border-bottom: 1px solid var(--deep-gold); padding-bottom: 0.2em; }
+.links a:hover { color: var(--deep-fg); border-color: var(--deep-fg); }
+footer { margin-top: clamp(3.5rem, 9vw, 6rem); padding-block: 2rem 3rem; text-align: center; border-top: 1px solid var(--line); }
+
+@media (max-width: 860px) {
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: auto; }
+  .mosaic .ph { height: 12rem; }
+  .m-palm { display: none; }
+  .t-title .tag { max-width: 9.5rem; }
+  .t-title { grid-column: 1 / 3; grid-row: auto; min-height: 30rem; }
+  .a-intro, .a-approach, .a-half, .a-goal, .a-portrait { grid-column: 1 / -1; grid-row: auto; }
+  .a-portrait { max-width: 26rem; }
+  .sites, .edu, .info-grid, .certs, .duo, .videos { grid-template-columns: minmax(0, 1fr); }
+  .vid { max-width: 20rem; }
+  .certs .a-half:last-child ul { grid-template-columns: minmax(0, 1fr); }
+  .site { min-height: 0; }
+  .practice { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .story, .g-row, .g-row.r3, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .contact-grid .ph { min-height: 18rem; }
+  .panel { aspect-ratio: 16 / 10; }
+  nav { gap: 1.25rem; }
+  .caps { letter-spacing: 0.22em; }
+}
+@media (max-width: 480px) {
+  .practice, .steps { grid-template-columns: minmax(0, 1fr); }
+  .practice .ph { min-height: 13rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn, nav a, .links a, .mail button { transition: color 0.25s, background 0.25s, border-color 0.25s, opacity 0.25s; }
+  .ph img { transition: transform 1.4s cubic-bezier(.2,.7,.2,1); }
+  .ph:hover img { transform: scale(1.08); }
+  .mosaic > * { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; }
+  .mosaic > *:nth-child(2) { animation-delay: 0.08s; }
+  .mosaic > *:nth-child(3) { animation-delay: 0.16s; }
+  .mosaic > *:nth-child(4) { animation-delay: 0.24s; }
+  .mosaic > *:nth-child(5) { animation-delay: 0.32s; }
+  @keyframes rise { from { transform: translateY(12px); } to { transform: none; } }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="mark">Carla Alvarez</span>
+    <nav class="caps" aria-label="Sections">
+      <a href="#practice">Practice</a>
+      <a href="#approach">Approach</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#websites">Websites</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="mosaic">
+    <div class="t-title tile">
+      <span class="caps">Multidisciplinary creative</span>
+      <h1>Carla<br>Alvarez</h1>
+      <p class="tag">I turn ideas into brands, interfaces and stories people remember.</p>
+      <img class="lily" src="img/lily-top.jpg" width="215" height="239" alt="">
+    </div>
+    <div class="ph"><img src="img/arch-row2.jpg" width="200" height="224" alt="Sunlit cream arches with palm shadows"></div>
+    <div class="ph"><img src="img/mono-b.jpg" width="273" height="305" alt="The CA monogram"></div>
+    <div class="ph m-palm"><img src="img/palm-row2.jpg" width="116" height="224" alt="A palm leaf casting a shadow on a cream wall"></div>
+  </div>
+  <div class="cta">
+    <a class="btn solid" href="#work">View the work</a>
+    <a class="btn" href="#contact">Start a conversation</a>
+  </div>
+
+  <section id="practice" aria-labelledby="practice-h">
+    <div class="head">
+      <span class="caps eyebrow">Practice</span>
+      <h2 id="practice-h">Six disciplines, <em>one hand</em></h2>
+    </div>
+    <ul class="practice">
+      <li class="cell tile"><h3>Brand identity</h3><p>Names, marks and systems that say who you are before a word is read.</p></li>
+      <li class="cell tile"><h3>Visual storytelling</h3><p>Image, sequence and tone that give an idea its pulse.</p></li>
+      <li class="cell tile"><h3>Digital marketing</h3><p>Campaigns and content made to be noticed, and to move people to act.</p></li>
+      <li class="cell tile"><h3>UI/UX and web</h3><p>Interfaces that feel clear, calm and a little unexpected.</p></li>
+      <li class="cell tile"><h3>Product design</h3><p>Products shaped around how people actually use them.</p></li>
+      <li class="cell tile"><h3>Creative direction</h3><p>One vision, kept steady across every place the work appears.</p></li>
+    </ul>
+  </section>
+
+  <section id="approach" aria-labelledby="approach-h">
+    <div class="approach deep">
+      <div class="head">
+        <span class="caps">Approach</span>
+        <h2 id="approach-h">Strategy first, <em>then beauty</em></h2>
+      </div>
+      <ol class="steps">
+        <li><span class="n">I</span><h3>Listen</h3><p>Understand the people, the goal and what is getting in the way.</p></li>
+        <li><span class="n">II</span><h3>Define</h3><p>Find the one idea worth building everything around.</p></li>
+        <li><span class="n">III</span><h3>Shape</h3><p>Give the idea form across identity, screen and story.</p></li>
+        <li><span class="n">IV</span><h3>Refine</h3><p>Edit until each detail earns its place.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="head">
+      <span class="caps eyebrow">About</span>
+      <h2 id="about-h">The creative <em>behind the work</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="ph a-portrait"><img src="img/portrait-carla.jpg" width="900" height="1200" alt="Portrait of Carla Alvarez in a black blazer and white blouse"></div>
+      <div class="a-cell tile a-intro">
+        <span class="caps">I'm</span>
+        <h3>Carla Alvarez</h3>
+        <p>A creative professional with a passion for visual storytelling, brand development and digital experiences that blend design, strategy and purpose.</p>
+      </div>
+      <div class="a-cell deep a-approach">
+        <span class="caps">My approach</span>
+        <p class="big">Design with intent, strategy and purpose.</p>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>Areas of focus</h3>
+        <ul>
+          <li>Brand identity</li>
+          <li>Digital and web design</li>
+          <li>Marketing and content creation</li>
+          <li>Photo and video editing</li>
+          <li>Visual communication</li>
+        </ul>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>What drives me</h3>
+        <ul>
+          <li>Creative problem solving</li>
+          <li>Meaningful storytelling</li>
+          <li>Brand growth</li>
+          <li>Elevated user experiences</li>
+        </ul>
+      </div>
+      <div class="a-cell deep a-goal">
+        <span class="caps">The goal</span>
+        <p class="big">To create intentional, impactful design that connects people, brands and ideas in a meaningful and lasting way.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="head">
+      <span class="caps eyebrow">Selected work</span>
+      <h2 id="work-h">Case <em>studies</em></h2>
+    </div>
+    <ul class="projects">
+      <li class="project">
+        <div class="duo">
+          <div class="panel img tile"><img src="img/alve-tea-collection.jpg" width="1204" height="1306" alt="Five ALVE tea bottles with gold caps on marble steps, in hibiscus rose, peach jasmine, mango blackberry, strawberry lime and blueberry pomegranate"></div>
+          <div class="panel img tile"><img src="img/alve-gift-collection.jpg" width="941" height="1670" alt="ALVE Tea collection board showing the five bottles front and back with nutrition labels, the gold gift box set and the brand footer"></div>
+        </div>
+        <div class="project-head">
+          <h3>ALVE</h3>
+          <span class="caps eyebrow">Brand identity &amp; packaging design</span>
+        </div>
+        <div class="story">
+          <div><h4>The brief</h4><p>Develop a premium beverage brand that combines natural ingredients with a sophisticated visual identity.</p></div>
+          <div><h4>The idea</h4><p>Explore the meeting point of botanical beauty, modern luxury and intentional packaging, through refined typography, elegant illustration and a distinctive color palette.</p></div>
+          <div><h4>What it became</h4><p>A conceptual luxury tea collection with a cohesive brand identity, product packaging, bottle designs and premium presentation concepts.</p></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="gallery">
+          <div class="g-row">
+            <figure><img src="img/cts-women-in-aviation.jpg" width="1600" height="800" alt="CTS Engines graphic celebrating Women in Aviation"><figcaption class="caps">Women in Aviation</figcaption></figure>
+            <figure><img src="img/cts-veterans-day.jpg" width="1600" height="800" alt="CTS Engines Veterans Day graphic"><figcaption class="caps">Veterans Day</figcaption></figure>
+          </div>
+          <div class="g-row">
+            <figure><img src="img/cts-thanksgiving.jpg" width="1600" height="900" alt="CTS Engines Thanksgiving graphic with an autumn table and engine turbine"><figcaption class="caps">Thanksgiving</figcaption></figure>
+            <figure><img src="img/cts-facility-map.jpg" width="1600" height="900" alt="Color coded floor plan of a CTS Engines facility"><figcaption class="caps">Facility map</figcaption></figure>
+          </div>
+          <div class="g-row r3">
+            <figure><img src="img/cts-test-stand-map.jpg" width="1225" height="856" alt="Interactive map of the CTS Engines test stand site with a gallery of buildings"><figcaption class="caps">Test stand interactive map</figcaption></figure>
+          </div>
+        </div>
+        <div class="project-head">
+          <h3>CTS Engines</h3>
+          <span class="caps eyebrow">Corporate design &amp; marketing</span>
+        </div>
+        <div class="story">
+          <div><h4>The brief</h4><p>Support the visual communication and marketing initiatives of an aviation engine maintenance, repair and overhaul company.</p></div>
+          <div><h4>The idea</h4><p>Translate complex aviation concepts into engaging, professional and accessible visual experiences, while keeping the corporate brand consistent.</p></div>
+          <div><h4>What it became</h4><p>A varied body of corporate marketing materials, digital campaigns, event collateral, interactive facility maps, presentations and multimedia content.</p></div>
+        </div>
+        <div class="videos-head"><span class="caps eyebrow">Videos</span></div>
+        <div class="videos">
+          <a class="vid" href="https://www.linkedin.com/posts/cts-engines_ctsengines-mro-aviation-activity-7528120966200270867-jelN" target="_blank" rel="noopener">
+            <span class="vid-thumb"><img src="img/video-cf6-hpt.jpg" width="782" height="1244" alt="Title card for the CF6 Core and HPT video, with a color coded engine cross-section"><span class="play" aria-hidden="true"></span></span>
+            <span class="vid-title">CF6 Core + HPT</span>
+            <span class="caps vid-meta">Core and high pressure turbine &middot; LinkedIn</span>
+          </a>
+          <a class="vid" href="https://youtube.com/shorts/afTIpqpoVkM" target="_blank" rel="noopener">
+            <span class="vid-thumb"><img src="img/video-cf6-lpt.jpg" width="772" height="1248" alt="Title card for the CF6 LPT video, with a cross-section of the low pressure turbine"><span class="play" aria-hidden="true"></span></span>
+            <span class="vid-title">CF6 LPT</span>
+            <span class="caps vid-meta">Low pressure turbine &middot; YouTube Short</span>
+          </a>
+          <a class="vid" href="https://youtube.com/shorts/oVXkkYRwKqU" target="_blank" rel="noopener">
+            <span class="vid-thumb"><img src="img/video-cf80c2-transport.jpg" width="752" height="1238" alt="Frame from the CF6-80C2 video showing an engine fan with a protective cover and the CTS Engines logo"><span class="play" aria-hidden="true"></span></span>
+            <span class="vid-title">Safe preparation and transportation of a CF6-80C2</span>
+            <span class="caps vid-meta">YouTube Short</span>
+          </a>
+        </div>
+        <p class="caps video-note">These videos can also be found on the <a href="https://www.linkedin.com/company/cts-engines/posts/?feedView=videos" target="_blank" rel="noopener">CTS Engines LinkedIn page</a>.</p>
+        <p class="visit caps">
+          <a href="https://www.ctsengines.com/our-test-stand" target="_blank" rel="noopener">Explore the interactive test stand</a>
+        </p>
+      </li>
+      <li class="project">
+        <div class="panel img tile"><img src="img/ocean-cleanup-annual-report.jpg" width="1536" height="1024" alt="Annual report mockup for a class project inspired by The Ocean Cleanup, showing a cover and two inside spreads"></div>
+        <div class="project-head">
+          <h3>Annual Report</h3>
+          <span class="caps eyebrow">Class project inspired by The Ocean Cleanup</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="websites" aria-labelledby="sites-h">
+    <div class="head">
+      <span class="caps eyebrow">Web design</span>
+      <h2 id="sites-h">Four concept <em>websites</em></h2>
+    </div>
+    <ul class="sites">
+      <li class="site tile">
+        <span class="caps">Recipe page</span>
+        <h3>Strawberry Cheesecake</h3>
+        <p>A recipe page with a clear ingredient list and a five-step method.</p>
+        <a class="go caps" href="https://alvarezcarla731-bot.github.io/CarlaArt2026/gra1144cP2CarlaAlvarez2026B/" target="_blank" rel="noopener">Visit the site</a>
+      </li>
+      <li class="site deep">
+        <span class="caps">Theater concept</span>
+        <h3>The Grand Stage</h3>
+        <p>A Broadway-inspired theater site with show listings, a seating chart and a ticket selector.</p>
+        <a class="go caps" href="https://alvarezcarla731-bot.github.io/CarlaArt2026/Gra1144CP4CarlaAlvarez2026D/Index.html" target="_blank" rel="noopener">Visit the site</a>
+      </li>
+      <li class="site deep">
+        <span class="caps">Online storefront</span>
+        <h3>&Eacute;LAN Luxury Apparel</h3>
+        <p>A storefront for a clothing line, built around one product page with details, sizing and care.</p>
+        <a class="go caps" href="https://alvarezcarla731-bot.github.io/CarlaArt2026/Gra1144CP6CarlaAlvarez2026F/Index.html" target="_blank" rel="noopener">Visit the site</a>
+      </li>
+      <li class="site tile">
+        <span class="caps">Booking platform</span>
+        <h3>Aurelia Travel</h3>
+        <p>A travel site for hotels, flights, packages, rental cars, cruises and activities.</p>
+        <a class="go caps" href="https://alvarezcarla731-bot.github.io/CarlaArt2026/Gra1144CP7CarlaAlvarez2026G/Index.html" target="_blank" rel="noopener">Visit the site</a>
+      </li>
+    </ul>
+    <p class="caps sites-note">Fictional concepts made for study. No real orders, bookings or tickets.</p>
+  </section>
+
+  <section aria-labelledby="exp-h">
+    <div class="head">
+      <span class="caps eyebrow">Experience</span>
+      <h2 id="exp-h">Professional <em>history</em></h2>
+    </div>
+    <ul class="exp">
+      <li class="tile"><div><span class="role">Marketing Coordinator</span><br><span class="where">CTS Engines</span></div><span class="caps when">Nov to Dec 2026</span><p class="desc">Contributing to corporate branding, digital marketing, visual communications, event marketing and multimedia production.</p></li>
+      <li class="tile"><div><span class="role">Marketing Intern</span><br><span class="where">CTS Engines</span></div><span class="caps when">Mar to Nov 2026</span><p class="desc">Supported creative development, social media content, graphic design and corporate marketing initiatives before progressing into the Marketing Coordinator role.</p></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="edu-h">
+    <div class="head">
+      <span class="caps eyebrow">Education</span>
+      <h2 id="edu-h">Studies and <em>honors</em></h2>
+    </div>
+    <ul class="edu">
+      <li class="tile">
+        <span class="caps">Aug 2024 to Jan 2027</span>
+        <h3>Associate of Arts</h3>
+        <p class="school">Broward College</p>
+        <p>4.0 GPA. Dean's List and Honors Society. Artwork exhibited at a Downtown Fort Lauderdale gallery in 2025.</p>
+      </li>
+      <li class="tile">
+        <span class="caps">Aug 2023 to Jun 2024</span>
+        <h3>High School Diploma</h3>
+        <p class="school">Downingtown West High School</p>
+        <p>3.9 GPA. Honors Society member.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="certificates" aria-labelledby="certs-h">
+    <div class="head">
+      <span class="caps eyebrow">Certificates</span>
+      <h2 id="certs-h">Twenty-one courses <em>completed</em></h2>
+    </div>
+    <div class="certs">
+      <div class="a-cell tile a-half">
+        <h3>Branding and design</h3>
+        <ul>
+          <li>Brand Design Foundations</li>
+          <li>Logo Development: Identity Development</li>
+          <li>Logo Trend Report 2021-2022</li>
+          <li>Graphic Design Foundations: Ideas, Concepts, and Form</li>
+        </ul>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>Typography and layout</h3>
+        <ul>
+          <li>The 33 Laws of Typography</li>
+          <li>Typography: Working with Grids</li>
+          <li>Layout and Composition: Grids</li>
+        </ul>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>Adobe and AI</h3>
+        <ul>
+          <li>Illustrator 2025 Essential Training</li>
+          <li>Adobe Illustrator: Tips and Techniques</li>
+          <li>Introduction to Generative AI with Adobe Express</li>
+          <li>Using Adobe Firefly with Photoshop</li>
+        </ul>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>Web, UX and marketing</h3>
+        <ul>
+          <li>Designing a First Website with Dreamweaver CC</li>
+          <li>CSS Fundamentals: Unlock the Power of Web Styling</li>
+          <li>Practical HTML for Marketing Projects</li>
+          <li>Improve SEO for Your Website</li>
+          <li>UX Design: 1 Overview</li>
+          <li>Social Media Marketing Foundations</li>
+        </ul>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>Photography</h3>
+        <ul>
+          <li>Introduction to Photography</li>
+          <li>Photography: First Steps</li>
+          <li>Photography Foundations: Exposure (part 1)</li>
+          <li>Taking Great Photos with Your Phone</li>
+        </ul>
+      </div>
+    </div>
+    <p class="caps certs-note">Completed in 2026 on LinkedIn Learning</p>
+  </section>
+
+  <section aria-labelledby="skills-h">
+    <div class="head">
+      <span class="caps eyebrow">Skills and tools</span>
+      <h2 id="skills-h">What I <em>bring</em></h2>
+    </div>
+    <div class="info-grid">
+      <div class="a-cell tile a-half">
+        <h3>Strengths</h3>
+        <ul>
+          <li>Problem-solving</li>
+          <li>Written and verbal communication</li>
+          <li>Attention to detail</li>
+          <li>Time management</li>
+          <li>Cross-functional collaboration</li>
+        </ul>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>Tools</h3>
+        <ul>
+          <li>Adobe Illustrator</li>
+          <li>Adobe Express</li>
+          <li>Adobe Firefly</li>
+          <li>Adobe Dreamweaver</li>
+          <li>HTML and CSS</li>
+          <li>Microsoft Office</li>
+          <li>Google Workspace</li>
+          <li>A wide range of AI apps</li>
+        </ul>
+      </div>
+      <div class="a-cell tile a-half">
+        <h3>Languages</h3>
+        <ul>
+          <li>English</li>
+          <li>Spanish</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="contact-grid">
+      <div class="contact-card deep">
+        <span class="caps">Let's connect</span>
+        <h2 id="contact-h">Have an idea that <em>deserves more?</em></h2>
+        <p class="closing">If you are building a brand, a product or a story, I would like to hear about it.</p>
+        <div class="mail"><button type="button" id="copy" aria-describedby="hint">alvarez.carla731@gmail.com</button></div>
+        <p class="hint" id="hint" role="status">Select the address to copy it.</p>
+        <p class="phone">914 987 4292</p>
+        <div class="links caps">
+          <a href="https://www.linkedin.com/in/carla-alvarez-a26541330" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="ph"><img src="img/notebook.jpg" width="264" height="353" alt="A burgundy notebook with a gold CA monogram and a gold pen on marble"></div>
+    </div>
+  </section>
+
+  <footer class="caps">&copy; Carla Alvarez</footer>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById("copy");
+  var hint = document.getElementById("hint");
+  btn.addEventListener("click", function () {
+    var text = btn.textContent.trim();
+    function done(ok) { hint.textContent = ok ? "Copied to clipboard." : "Press and hold to copy the address."; }
+    try {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () {
+        var r = document.createRange(); r.selectNodeContents(btn);
+        var s = getSelection(); s.removeAllRanges(); s.addRange(r); done(false);
+      });
+    } catch (e) { done(false); }
+  });
+})();
+</script>
+</body>
+</html>
